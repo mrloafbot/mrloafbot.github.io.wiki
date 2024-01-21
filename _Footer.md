@@ -1,1 +1,1 @@
-# mrloafbot.github.io wiki
+# mrloafbot.github.io
